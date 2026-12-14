@@ -542,7 +542,7 @@
  {
    "Country": "China",
    "Status": "operating",
-   "BF (coal)": 909414,
+   "BF (coal)": 907840,
    "DRI (coal)": 300,
    "DRI (methane)": 0,
    "DRI (H2)": 1000,
@@ -562,7 +562,7 @@
  {
    "Country": "China",
    "Status": "construction",
-   "BF (coal)": 32318,
+   "BF (coal)": 31054,
    "DRI (coal)": 0,
    "DRI (methane)": 0,
    "DRI (H2)": 555,
@@ -902,7 +902,7 @@
  {
    "Country": "India",
    "Status": "operating",
-   "BF (coal)": 118566,
+   "BF (coal)": 120066,
    "DRI (coal)": 22820,
    "DRI (methane)": 10730,
    "DRI (H2)": 1200,
@@ -922,7 +922,7 @@
  {
    "Country": "India",
    "Status": "construction",
-   "BF (coal)": 26500,
+   "BF (coal)": 26300,
    "DRI (coal)": 2490,
    "DRI (methane)": 0,
    "DRI (H2)": 0,
@@ -2732,7 +2732,7 @@
  {
    "Country": "Global",
    "Status": "operating",
-   "BF (coal)": 1490553,
+   "BF (coal)": 1490479,
    "DRI (coal)": 27692,
    "DRI (methane)": 93331,
    "DRI (H2)": 3834,
@@ -2752,7 +2752,7 @@
  {
    "Country": "Global",
    "Status": "construction",
-   "BF (coal)": 65753,
+   "BF (coal)": 64289,
    "DRI (coal)": 4590,
    "DRI (methane)": 25550,
    "DRI (H2)": 3128,
