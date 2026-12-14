@@ -64,10 +64,10 @@
  },
  {
    "Country": "India",
-   "summary_1": "<span>{{159}}mtpa</span><br>ironmaking capacity<br>in operation",
+   "summary_1": "<span>{{160}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{292}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{145}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{353}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_3": "<span>{{149}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_4": "<span>{{351}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "Nigeria",
@@ -157,8 +157,8 @@
    "Country": "Canada",
    "summary_1": "<span>{{7}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{3}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{15}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{4}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_3": "<span>{{16}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_4": "<span>{{2}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "Malaysia",
@@ -171,20 +171,20 @@
    "Country": "United States",
    "summary_1": "<span>{{31}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{5}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{112}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_3": "<span>{{113}}mtpa</span><br>steelmaking capacity<br>in operation",
    "summary_4": "<span>{{11}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "Mexico",
    "summary_1": "<span>{{7}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{2}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{23}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{6}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_3": "<span>{{25}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_4": "<span>{{4}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "China",
-   "summary_1": "<span>{{916}}mtpa</span><br>ironmaking capacity<br>in operation",
-   "summary_2": "<span>{{83}}mtpa</span><br>ironmaking capacity<br>in development",
+   "summary_1": "<span>{{915}}mtpa</span><br>ironmaking capacity<br>in operation",
+   "summary_2": "<span>{{82}}mtpa</span><br>ironmaking capacity<br>in development",
    "summary_3": "<span>{{1089}}mtpa</span><br>steelmaking capacity<br>in operation",
    "summary_4": "<span>{{104}}mtpa</span><br>steelmaking capacity<br>in development"
  },
@@ -234,7 +234,7 @@
    "Country": "Luxembourg",
    "summary_1": "<span>{{0}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{0}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{4}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_3": "<span>{{3}}mtpa</span><br>steelmaking capacity<br>in operation",
    "summary_4": "<span>{{0}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
@@ -249,7 +249,7 @@
    "summary_1": "<span>{{0}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{3}}mtpa</span><br>ironmaking capacity<br>in development",
    "summary_3": "<span>{{1}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{6}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_4": "<span>{{5}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "Morocco",
@@ -290,8 +290,8 @@
    "Country": "Philippines",
    "summary_1": "<span>{{2}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{2}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{4}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{11}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_3": "<span>{{5}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_4": "<span>{{7}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "Zimbabwe",
@@ -309,7 +309,7 @@
  },
  {
    "Country": "New Zealand",
-   "summary_1": "<span>{{1}}mtpa</span><br>ironmaking capacity<br>in operation",
+   "summary_1": "<span>{{0}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{0}}mtpa</span><br>ironmaking capacity<br>in development",
    "summary_3": "<span>{{1}}mtpa</span><br>steelmaking capacity<br>in operation",
    "summary_4": "<span>{{0}}mtpa</span><br>steelmaking capacity<br>in development"
@@ -326,7 +326,7 @@
    "summary_1": "<span>{{3}}mtpa</span><br>ironmaking capacity<br>in operation",
    "summary_2": "<span>{{0}}mtpa</span><br>ironmaking capacity<br>in development",
    "summary_3": "<span>{{6}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{5}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_4": "<span>{{4}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "Belarus",
@@ -373,9 +373,9 @@
  {
    "Country": "South Korea",
    "summary_1": "<span>{{54}}mtpa</span><br>ironmaking capacity<br>in operation",
-   "summary_2": "<span>{{7}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{81}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{6}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_2": "<span>{{10}}mtpa</span><br>ironmaking capacity<br>in development",
+   "summary_3": "<span>{{84}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_4": "<span>{{4}}mtpa</span><br>steelmaking capacity<br>in development"
  },
  {
    "Country": "Kenya",
@@ -443,7 +443,7 @@
  {
    "Country": "Oman",
    "summary_1": "<span>{{2}}mtpa</span><br>ironmaking capacity<br>in operation",
-   "summary_2": "<span>{{12}}mtpa</span><br>ironmaking capacity<br>in development",
+   "summary_2": "<span>{{13}}mtpa</span><br>ironmaking capacity<br>in development",
    "summary_3": "<span>{{3}}mtpa</span><br>steelmaking capacity<br>in operation",
    "summary_4": "<span>{{5}}mtpa</span><br>steelmaking capacity<br>in development"
  },
@@ -638,9 +638,9 @@
  },
  {
    "Country": "Global",
-   "summary_1": "<span>{{1657}}mtpa</span><br>ironmaking capacity<br>in operation",
-   "summary_2": "<span>{{633}}mtpa</span><br>ironmaking capacity<br>in development",
-   "summary_3": "<span>{{2228}}mtpa</span><br>steelmaking capacity<br>in operation",
-   "summary_4": "<span>{{831}}mtpa</span><br>steelmaking capacity<br>in development"
+   "summary_1": "<span>{{1656}}mtpa</span><br>ironmaking capacity<br>in operation",
+   "summary_2": "<span>{{635}}mtpa</span><br>ironmaking capacity<br>in development",
+   "summary_3": "<span>{{2237}}mtpa</span><br>steelmaking capacity<br>in operation",
+   "summary_4": "<span>{{817}}mtpa</span><br>steelmaking capacity<br>in development"
  }
 ]
