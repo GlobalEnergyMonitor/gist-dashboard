@@ -35,7 +35,7 @@
    "Country": "Algeria",
    "Status": "announced",
    "BOF": 0,
-   "EAF": 4400,
+   "EAF": 4200,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -387,7 +387,7 @@
    "Country": "Canada",
    "Status": "operating",
    "BOF": 5800,
-   "EAF": 8750,
+   "EAF": 10600,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -403,7 +403,7 @@
    "Country": "Canada",
    "Status": "construction",
    "BOF": 0,
-   "EAF": 1850,
+   "EAF": 0,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -722,24 +722,24 @@
  {
    "Country": "India",
    "Status": "operating",
-   "BOF": 90663,
+   "BOF": 92264,
    "EAF": 26578,
-   "IF": 13768,
-   "Other or unspecified": 14450
+   "IF": 14040,
+   "Other or unspecified": 15950
  },
  {
    "Country": "India",
    "Status": "announced",
    "BOF": 177142,
-   "EAF": 36080,
-   "IF": 17594,
-   "Other or unspecified": 84690
+   "EAF": 34080,
+   "IF": 17322,
+   "Other or unspecified": 83190
  },
  {
    "Country": "India",
    "Status": "construction",
-   "BOF": 31192,
-   "EAF": 4294,
+   "BOF": 31591,
+   "EAF": 5294,
    "IF": 2064,
    "Other or unspecified": 0
  },
@@ -987,7 +987,7 @@
    "Country": "Luxembourg",
    "Status": "operating",
    "BOF": 0,
-   "EAF": 3600,
+   "EAF": 2600,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1059,7 +1059,7 @@
    "Country": "Mexico",
    "Status": "operating",
    "BOF": 2500,
-   "EAF": 20541,
+   "EAF": 22041,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1075,7 +1075,7 @@
    "Country": "Mexico",
    "Status": "construction",
    "BOF": 0,
-   "EAF": 5600,
+   "EAF": 4100,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1226,7 +1226,7 @@
  {
    "Country": "New Zealand",
    "Status": "operating",
-   "BOF": 670,
+   "BOF": 0,
    "EAF": 650,
    "IF": 0,
    "Other or unspecified": 0
@@ -1347,7 +1347,7 @@
    "Country": "Oman",
    "Status": "operating",
    "BOF": 0,
-   "EAF": 3200,
+   "EAF": 3100,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1355,7 +1355,7 @@
    "Country": "Oman",
    "Status": "announced",
    "BOF": 0,
-   "EAF": 100,
+   "EAF": 0,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1419,7 +1419,7 @@
    "Country": "Philippines",
    "Status": "operating",
    "BOF": 2000,
-   "EAF": 2100,
+   "EAF": 2600,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1427,7 +1427,7 @@
    "Country": "Philippines",
    "Status": "announced",
    "BOF": 0,
-   "EAF": 6500,
+   "EAF": 3000,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1435,7 +1435,7 @@
    "Country": "Philippines",
    "Status": "construction",
    "BOF": 0,
-   "EAF": 3300,
+   "EAF": 2200,
    "IF": 0,
    "Other or unspecified": 1500
  },
@@ -1515,7 +1515,7 @@
    "Country": "Romania",
    "Status": "operating",
    "BOF": 0,
-   "EAF": 1335,
+   "EAF": 1035,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1531,7 +1531,7 @@
    "Country": "Romania",
    "Status": "construction",
    "BOF": 0,
-   "EAF": 300,
+   "EAF": 0,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1707,7 +1707,7 @@
    "Country": "South Korea",
    "Status": "operating",
    "BOF": 53000,
-   "EAF": 27885,
+   "EAF": 30685,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -1723,7 +1723,7 @@
    "Country": "South Korea",
    "Status": "construction",
    "BOF": 0,
-   "EAF": 2500,
+   "EAF": 0,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -2043,7 +2043,7 @@
    "Country": "United Kingdom",
    "Status": "operating",
    "BOF": 4500,
-   "EAF": 1500,
+   "EAF": 1750,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -2051,7 +2051,7 @@
    "Country": "United Kingdom",
    "Status": "announced",
    "BOF": 0,
-   "EAF": 1330,
+   "EAF": 780,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -2067,7 +2067,7 @@
    "Country": "United States",
    "Status": "operating",
    "BOF": 30651,
-   "EAF": 81545,
+   "EAF": 82135,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -2075,7 +2075,7 @@
    "Country": "United States",
    "Status": "announced",
    "BOF": 0,
-   "EAF": 7700,
+   "EAF": 5000,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -2083,7 +2083,7 @@
    "Country": "United States",
    "Status": "construction",
    "BOF": 0,
-   "EAF": 3740,
+   "EAF": 5850,
    "IF": 0,
    "Other or unspecified": 0
  },
@@ -2186,24 +2186,24 @@
  {
    "Country": "Global",
    "Status": "operating",
-   "BOF": 1459156,
-   "EAF": 720453,
-   "IF": 27469,
-   "Other or unspecified": 21302
+   "BOF": 1460087,
+   "EAF": 726543,
+   "IF": 27741,
+   "Other or unspecified": 22802
  },
  {
    "Country": "Global",
    "Status": "announced",
    "BOF": 275446,
-   "EAF": 245410,
-   "IF": 18277,
-   "Other or unspecified": 120690
+   "EAF": 236360,
+   "IF": 18005,
+   "Other or unspecified": 119190
  },
  {
    "Country": "Global",
    "Status": "construction",
-   "BOF": 54145,
-   "EAF": 110479,
+   "BOF": 54544,
+   "EAF": 106339,
    "IF": 2564,
    "Other or unspecified": 4200
  }
